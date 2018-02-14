@@ -1,0 +1,58 @@
+# UUID4
+
+This utility lets you easily generate and verify UUID4-compliant strings.
+
+## Procedures
+
+<details open>
+	<summary><code>GenerateUUID4()</code></summary>
+<!--<p>&nbsp;&nbsp;<b>Parameters:</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;a$ - A String that will be analysed.</p>-->
+
+<p>&nbsp;&nbsp;<b>Returns :</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;A UUID4-compliant String.</p>
+</details><br>
+
+<details open>
+	<summary><code>IsUUID4Compliant(uuid4$)</code></summary>
+<p>&nbsp;&nbsp;<b>Parameters:</b><br>
+	&nbsp;&nbsp;&nbsp;&nbsp;uuid4$ - A String that will be analysed.</p>
+
+<p>&nbsp;&nbsp;<b>Returns :</b><br>
+	&nbsp;&nbsp;&nbsp;&nbsp;A nonzero value if <i>uuid4$</i> matches the <i>#REGEX_ID_UUID4`</i> regex.</p>
+</details>
+
+## Additional Informations
+
+When importing the utility for the first time in your code, it will automatically initialyze the regex.<br>
+In case the [initilisation] fails, a message will be printed to the debugger and the program will end with the exit code corresponding to <code>#_ERR_REGEX_UUID4CreationFailure</code>.
+
+<b>Constants & Enumerations used:</b><br>
+&nbsp;&nbsp;● <code>#REGEX_UUID4</code><br><br>
+&nbsp;&nbsp;● Regex<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⚬ <code>#REGEX_ID_UUID4</code><br>
+&nbsp;&nbsp;● ErrorCode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⚬ <code>#ERR_REGEX_UUID4CreationFailure</code>
+
+## Version History
+
+### 1.1.0 (In the making...)
+&nbsp;&nbsp;● Changed the <code>#_ERR_REGEX_UUID4CreationFailure</code> constant to <code>#ERR_REGEX_UUID4CreationFailure</code>.<br>
+&nbsp;&nbsp;● Changed the <code>#_REGEX_UUID4</code> constant to <code>#REGEX_UUID4</code>.<br>
+&nbsp;&nbsp;● Deleted the Logger version of the utility.
+
+### 1.0.2
+&nbsp;&nbsp;● Added folding characters and section titles<br>
+&nbsp;&nbsp;● Implemented the [Unit Testing](doc.unittest.md) utility.<br>
+&nbsp;&nbsp;● Deprecated the Logger version of the utility.
+
+### 1.0.1
+&nbsp;&nbsp;● Added a basic test.<br>
+&nbsp;&nbsp;● Added a version that uses the [Logger](doc-logger.md) utility.<br>
+
+### 1.0.0 (Prior to using semantic versioning)
+&nbsp;&nbsp;● Created UUID4.pb and UUID4-Lite.pb<br>
+&nbsp;&nbsp;● Deleted UUID4-Lite.pb
+
+## Planned Features
+* A byte[] version of the generate ?
