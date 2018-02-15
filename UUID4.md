@@ -1,5 +1,3 @@
-# UUID4
-
 This utility lets you easily generate and verify UUID4-compliant strings.
 
 ## Procedures
@@ -16,11 +14,13 @@ This utility lets you easily generate and verify UUID4-compliant strings.
 <details open>
 	<summary><code>IsUUID4Compliant(uuid4$)</code></summary>
 <p>&nbsp;&nbsp;<b>Parameters:</b><br>
-	&nbsp;&nbsp;&nbsp;&nbsp;uuid4$ - A String that will be analysed.</p>
+	&nbsp;&nbsp;&nbsp;&nbsp;<i>uuid4$</i> - A String that will be analysed.</p>
 
 <p>&nbsp;&nbsp;<b>Returns :</b><br>
 	&nbsp;&nbsp;&nbsp;&nbsp;A nonzero value if <i>uuid4$</i> matches the <i>#REGEX_ID_UUID4`</i> regex.</p>
 </details>
+
+<br>
 
 ## Additional Informations
 
@@ -34,6 +34,8 @@ In case the [initilisation] fails, a message will be printed to the debugger and
 &nbsp;&nbsp;● ErrorCode<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⚬ <code>#ERR_REGEX_UUID4CreationFailure</code>
 
+<br>
+
 ## Version History
 
 ### 1.1.0 (In the making...)
@@ -43,16 +45,18 @@ In case the [initilisation] fails, a message will be printed to the debugger and
 
 ### 1.0.2
 &nbsp;&nbsp;● Added folding characters and section titles<br>
-&nbsp;&nbsp;● Implemented the [Unit Testing](doc.unittest) utility.<br>
+&nbsp;&nbsp;● Implemented the [Unit Testing](Unit-Test) utility.<br>
 &nbsp;&nbsp;● Deprecated the Logger version of the utility.
 
 ### 1.0.1
 &nbsp;&nbsp;● Added a basic test.<br>
-&nbsp;&nbsp;● Added a version that uses the [Logger](doc-logger) utility.<br>
+&nbsp;&nbsp;● Added a version that uses the [Logger](Logger) utility.<br>
 
 ### 1.0.0 (Prior to using semantic versioning)
 &nbsp;&nbsp;● Created UUID4.pb and UUID4-Lite.pb<br>
 &nbsp;&nbsp;● Deleted UUID4-Lite.pb
+
+<br>
 
 ## Planned Features
 * A byte[] version of the generate ?
