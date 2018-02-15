@@ -43,12 +43,12 @@ In case the [initilisation] fails, a message will be printed to the debugger and
 
 ### 1.0.2
 &nbsp;&nbsp;● Added folding characters and section titles<br>
-&nbsp;&nbsp;● Implemented the [Unit Testing](doc.unittest.md) utility.<br>
+&nbsp;&nbsp;● Implemented the [Unit Testing](doc.unittest) utility.<br>
 &nbsp;&nbsp;● Deprecated the Logger version of the utility.
 
 ### 1.0.1
 &nbsp;&nbsp;● Added a basic test.<br>
-&nbsp;&nbsp;● Added a version that uses the [Logger](doc-logger.md) utility.<br>
+&nbsp;&nbsp;● Added a version that uses the [Logger](doc-logger) utility.<br>
 
 ### 1.0.0 (Prior to using semantic versioning)
 &nbsp;&nbsp;● Created UUID4.pb and UUID4-Lite.pb<br>
