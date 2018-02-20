@@ -3,6 +3,7 @@ Welcome to the PB-Utils wiki!
 This page will be a bit basic until a good structure is found, the others won't.
 
 **Documentation:**<br>
+&nbsp;&nbsp;● [Localizer](Localizer)<br>
 &nbsp;&nbsp;● [Logger](Logger)<br>
 &nbsp;&nbsp;● [Semantic Versioning](Semantic-Versioning)<br>
 &nbsp;&nbsp;● [Strings](Strings)<br>
